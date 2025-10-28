@@ -1,88 +1,115 @@
-<!-- Profile Header -->
-<h1 align="center">👋 Hey, I'm Rupesh Kumar Sahu</h1>
-<h3 align="center">Front-End Developer | Turning Ideas into Interactive Web Experiences</h3>
+<!-- Gradient Capsule Header -->
+<!-- Simplified minimal banner (small wave, no overlap) -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=soft&height=110&color=0:0ea5e9,100:111827&text=Rupesh%20Kumar%20Sahu&fontColor=ffffff&fontSize=34&fontAlignY=40&desc=Front-End%20Developer&descAlignY=65"
+    alt="Rupesh Kumar Sahu Header"
+  />
+</p>
+
+<!-- Typing animation (cleanly separated) -->
+<p align="center">
+  <img
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3500&pause=600&color=0EA5E9&center=true&vCenter=true&width=650&lines=Turning+ideas+into+interactive+web+experiences;Building+modern+and+responsive+UIs;React+%2B+Tailwind+%2B+JavaScript"
+    alt="Typing animation"
+  />
+</p>
+
+<!-- Stats & trophies neatly aligned -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Rupeshsahu702&style=for-the-badge&color=0ea5e9" alt="Profile views" />
+</p>
+
+
 
 ---
 
-### 🧑‍💻 About Me
+## 👋 Hey, I'm Rupesh Kumar Sahu
+**Front-End Developer** | I build intuitive, responsive, and visually engaging web interfaces.  
+Currently at **Code2dbug**, turning clean designs into fast, accessible experiences.
 
-Once a curious learner exploring HTML and CSS, I’ve grown into a passionate **Front-End Developer** who loves crafting intuitive, responsive, and visually engaging web interfaces.  
-Currently working at **Code2dbug**, where I turn creative designs into pixel-perfect web experiences.
-
-💡 I enjoy blending **design and technology** to deliver fast, accessible, and user-friendly websites.  
-🚀 My goal is to become a full-stack developer and build impactful digital products.
-
----
-
-### 🧩 Recent Projects
-
-#### 🖥️ 1. Company Website (React.js)
-Built a complete **company website** from scratch using **React.js** and **Tailwind CSS** while working at *Code2dbug*.  
-The site focuses on performance, responsiveness, and modern UI/UX principles.  
-🔹 Role: Front-End Developer  
-🔹 Stack: React.js, Tailwind CSS, JavaScript  
-🔹 Highlights: Component-based structure, smooth animations, SEO optimization  
-
----
-#### ⚙️ 2. Troubleshooter App (Python + CMD)
-Developed a **Troubleshooter App** that automates the process of identifying and fixing basic system or network issues through **Command Prompt** commands.  
-🔹 Role: Python Developer  
-🔹 Stack: Python, OS Module, Subprocess  
-🔹 Highlights: CLI interface, command-based automation, problem diagnosis  
+- 💡 I love blending **design + tech** to ship delightful UI.
+- 🚀 Learning **Next.js** and **Framer Motion** to level up interactivity.
+- 🎯 Goal: grow into full-stack and deliver impactful products.
 
 ---
 
-#### 📰 3. Advanced Blogging Web App
-Created a full-featured **Blogging Platform** where users can write, edit, and publish blogs with authentication and dashboard management.  
-This was my **most complex and longest project**, showcasing my understanding of full-stack logic and UI management.  
-🔹 Role: Full-Stack Developer  
-🔹 Stack: HTML, CSS, JavaScript, PHP / Node.js (if applicable), MySQL  
-🔹 Highlights: CRUD functionality, user authentication, responsive design  
-🔗 [View Code on GitHub](https://github.com/Rupeshsahu702/Advance-Blog-management-website)
+## 🧩 Recent Projects
 
-### 🧰 Tech Stack
+### 🖥️ Company Website (React.js)
+- **Role:** Front-End Developer  
+- **Stack:** React, Tailwind, JavaScript  
+- **Highlights:** Component-driven architecture, smooth micro-interactions, SEO-first
 
-**Languages & Tools:**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+### ⚙️ Troubleshooter App (Python + CMD)
+- **Role:** Python Developer  
+- **Stack:** Python (os, subprocess)  
+- **Highlights:** CLI flows, command automation, baseline diagnostics
 
----
-
-### 📈 GitHub Stats
-
-![Rupesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Rupeshsahu702&show_icons=true&theme=radical)
+### 📰 Advanced Blogging Web App
+- **Role:** Full-Stack Developer  
+- **Stack:** HTML, CSS, JS, PHP/Node, MySQL  
+- **Highlights:** Auth, CRUD, responsive UI  
+- 🔗 **Code:** [Advance-Blog-management-website](https://github.com/Rupeshsahu702/Advance-Blog-management-website)
 
 ---
 
-### 🏆 Achievements & Highlights
+## 🧰 Tech Stack
 
-- 💻 Working as a **Front-End Developer at Code2dbug**
-- 🌐 Created multiple responsive and SEO-optimized websites
-- 🧠 Always learning — currently exploring **Next.js** and **Framer Motion**
-- 🧩 Believe in “Clean Code, Better Experience”
+<p>
+  <img src="https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26" />
+  <img src="https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=1572B6" />
+  <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/TailwindCSS-111827?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC" />
+  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-111827?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC" />
+</p>
 
----
+<!-- Fun animated divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0ea5e9&height=2&section=header&reversal=true"/>
+</p>
 
-### 📫 Connect With Me
+## 📈 GitHub Stats
 
-<p align="left">
-<a href="https://www.linkedin.com/in/rupesh-kumar-sahu-80bb51304/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://www.instagram.com/i_am_r_u_p_e_s_h" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="mailto:rupeshkumarsahu702">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Rupeshsahu702&show_icons=true&theme=radical&hide_border=true" alt="stats" />
+  <img height="160" src="https://github-readme-streak-stats.herokuapp.com?user=Rupeshsahu702&theme=radical&hide_border=true" alt="streak" />
+</p>
+
+<!-- Activity Graph -->
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rupeshsahu702&theme=react-dark&hide_border=true&area=true" alt="activity graph" />
 </p>
 
 ---
 
+## 🏆 Highlights
+- 💻 Front-End Developer at **Code2dbug**
+- 🌐 Built responsive, SEO-optimized websites
+- 🧠 Exploring **Next.js** and **Framer Motion**
+- 🧩 Philosophy: *Clean code → Better experience*
 
-⭐ *“Code with passion, create with purpose.”*
+---
+
+## 📫 Connect With Me
+
+<p>
+  <a href="https://www.linkedin.com/in/rupesh-kumar-sahu-80bb51304/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+  </a>
+  <a href="https://www.instagram.com/i_am_r_u_p_e_s_h" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" />
+  </a>
+  <!-- TODO: fix the email address to a valid mailto: link -->
+  <a href="mailto:rupeshkumarsahu702@gmail.com">
+    <img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=D14836" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  ⭐ <i>“Code with passion, create with purpose.”</i>
+</p>
