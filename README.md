@@ -17,10 +17,8 @@
 
 <!-- Stats & trophies neatly aligned -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Rupeshsahu702&style=for-the-badge&color=0ea5e9" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Profile%20Views-50+-0ea5e9?style=for-the-badge" />
 </p>
-
-
 
 ---
 
